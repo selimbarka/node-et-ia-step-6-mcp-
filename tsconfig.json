@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    // ── Output ────────────────────────────────────────────────────────────
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "src",
+    "outDir": "dist",
+
+    // ── Strictness ────────────────────────────────────────────────────────
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+
+    // ── Interop ───────────────────────────────────────────────────────────
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+
+    // ── Developer experience ──────────────────────────────────────────────
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
